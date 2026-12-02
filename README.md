@@ -1,9 +1,39 @@
 # dotfiles
 
+## Shell
+
+| ツール |                                                                |
+| ------ | -------------------------------------------------------------- |
+| fish   | alias、キーバインド、プロンプト、fzf 連携、fisher のプラグイン |
+| zsh    | `.zshrc`、`.profile`                                           |
+
 ## Terminal
 
-kitty conf https://sw.kovidgoyal.net/kitty/conf/
+| ツール  |      |
+| ------- | ---- |
+| kitty   | config |
+| Ghostty | config |
+| herdr   | config |
 
-kitty setup https://www.how2shout.com/linux/how-to-install-kitty-terminal-on-ubuntu-22-04-or-20-04
+## Editor
 
-![alt text](img/README-1.png)
+| ツール  |                                        |
+| ------- | -------------------------------------- |
+| Neovim  | LazyVim ベースの config                 |
+| VS Code | settings、keybindings、tasks、snippets |
+
+## CLI
+
+| ツール   |                                 |
+| -------- | ------------------------------- |
+| Git      | `.gitconfig`、グローバル ignore |
+| yazi     | config                          |
+| mise     | パッケージ、タスク  |
+| Homebrew | Brewfile (パッケージ、cask)     |
+
+## macOS
+
+| ツール             |                                      |
+| ------------------ | ------------------------------------ |
+| Karabiner-Elements | キーリマップのルール                 |
+| Hammerspoon        | アプリ起動・フォーカス用のホットキー |
