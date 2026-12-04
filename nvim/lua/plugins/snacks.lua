@@ -1,3 +1,22 @@
+local excludes = {
+  -- common
+  ".git", ".DS_Store", "*.log", "tmp", ".cache", "coverage",
+  "*.min.js", "*.map",
+  -- mise
+  ".mise",
+  -- python
+  "venv", ".venv", "__pycache__", "*.pyc", ".pytest_cache",
+  ".mypy_cache", ".ruff_cache", ".tox", "*.egg-info", ".ipynb_checkpoints",
+  -- ruby
+  ".bundle", "vendor/bundle",
+  -- go
+  "vendor", "bin",
+  -- ts/js
+  "node_modules", "dist", "build", ".next", ".nuxt", ".turbo",
+  "*.tsbuildinfo",
+  "package-lock.json", "yarn.lock", "pnpm-lock.yaml",
+}
+
 return {
   {
     "folke/snacks.nvim",
@@ -13,12 +32,17 @@ return {
             hidden = true,
             ignored = true,
             follow_file = true,
+            exclude = { ".git", ".mise", ".DS_Store" },
           },
           grep = {
             hidden = true,
+            ignored = true,
+            exclude = excludes,
           },
           files = {
             hidden = true,
+            ignored = true,
+            exclude = excludes,
           },
         },
       },
