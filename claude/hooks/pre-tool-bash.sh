@@ -22,7 +22,7 @@ for denied_file in "${DENIED_FILES[@]}"; do
   fi
 done
 
-CONFIG_FILE=".claude/vetol.json"
+CONFIG_FILE="$HOME/.claude/vetol.json"
 
 if [ ! -f "$CONFIG_FILE" ]; then
   jq -n --arg cfg "$CONFIG_FILE" '{
