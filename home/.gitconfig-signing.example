@@ -1,0 +1,2 @@
+[user]
+	signingkey = /path/to/your/signing_key.pub
