@@ -64,7 +64,7 @@
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
     "allowUnsandboxedCommands": false,
-    "excludedCommands": ["git commit:*", "git push:*"],
+    "excludedCommands": ["git commit:*"],
     "network": { "allowedDomains": [] },
     "credentials": {
       "files": [],
