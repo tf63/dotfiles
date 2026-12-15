@@ -66,7 +66,7 @@
 ## Allowed Commands
 
 - `Bash` コマンドは以下のものだけ許可されています
-- `git commit` は必ず単独で実行しなさい
+- `git commit`, `git push` は必ず単独で実行しなさい
 
 ```bash
 # Read-only Operations
