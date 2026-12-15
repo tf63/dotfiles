@@ -19,3 +19,6 @@
 
 [ghq]
 	root = ~/projects
+
+[include]
+	path = ~/.gitconfig-signing

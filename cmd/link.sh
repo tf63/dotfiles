@@ -13,6 +13,7 @@ ln -sf ~/projects/dotfiles/vscode/tasks.json ~/Library/Application\ Support/Code
 ln -sf ~/projects/dotfiles/vscode/snippets ~/Library/Application\ Support/Code/User/snippets
 
 ln -sf ~/projects/dotfiles/home/.gitconfig ~/.gitconfig
+ln -sf ~/projects/dotfiles/home/.gitconfig-signing ~/.gitconfig-signing
 ln -sf ~/projects/dotfiles/home/.zshrc ~/.zshrc
 ln -sf ~/projects/dotfiles/home/.profile ~/.profile
 
