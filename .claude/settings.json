@@ -60,6 +60,16 @@
     "type": "command",
     "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/statusline.sh"
   },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": false,
+    "network": { "allowedDomains": [] },
+    "credentials": {
+      "files": [],
+      "envVars": []
+    }
+  },
   "plansDirectory": ".claude/plans",
   "autoMemoryDirectory": ".claude/memories",
   "enabledMcpjsonServers": [],
