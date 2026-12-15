@@ -17,8 +17,8 @@
 
 ## Terminal
 
-| ツール  |      |
-| ------- | ---- |
+| ツール  |        |
+| ------- | ------ |
 | kitty   | config |
 | Ghostty | config |
 | herdr   | config |
@@ -27,7 +27,7 @@
 
 | ツール  |                                        |
 | ------- | -------------------------------------- |
-| Neovim  | LazyVim ベースの config                 |
+| Neovim  | LazyVim ベースの config                |
 | VS Code | settings、keybindings、tasks、snippets |
 
 ## CLI
@@ -36,7 +36,7 @@
 | -------- | ------------------------------- |
 | Git      | `.gitconfig`、グローバル ignore |
 | yazi     | config                          |
-| mise     | パッケージ、タスク  |
+| mise     | パッケージ、タスク              |
 | Homebrew | Brewfile (パッケージ、cask)     |
 
 ## macOS

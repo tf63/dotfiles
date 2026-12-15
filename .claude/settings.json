@@ -46,9 +46,7 @@
   "enabledMcpjsonServers": [],
   "disabledMcpjsonServers": [],
   "disableArtifact": true,
-  "companyAnnouncements": [
-    "これは dotfiles のリポジトリです"
-  ],
+  "companyAnnouncements": ["これは dotfiles のリポジトリです"],
   "skillOverrides": {
     "artifact-design": "off"
   },

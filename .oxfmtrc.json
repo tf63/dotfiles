@@ -29,6 +29,10 @@
     "**/.next/**/*",
     "**/.vercel/**/*",
     "**/.swc/**/*",
-    "**/.turbo/**/*"
+    "**/.turbo/**/*",
+    "**/.mise/**/*",
+    "**/mise/locks/**/*",
+    "karabiner.json",
+    "lazy-lock.json"
   ]
 }

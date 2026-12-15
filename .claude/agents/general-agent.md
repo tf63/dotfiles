@@ -1,7 +1,7 @@
 ---
-name: 'general-agent'
-description: '汎用的なエージェントです'
-model: 'sonnet'
+name: "general-agent"
+description: "汎用的なエージェントです"
+model: "sonnet"
 disallowedTools: [
     Write
     LSP
@@ -17,14 +17,14 @@ disallowedTools: [
   ]
 hooks:
   PreToolUse:
-    - matcher: 'Bash'
+    - matcher: "Bash"
       hooks:
         - type: command
-          command: '.claude/hooks/pre-tool-bash.sh'
-    - matcher: 'Read'
+          command: ".claude/hooks/pre-tool-bash.sh"
+    - matcher: "Read"
       hooks:
         - type: command
-          command: '.claude/hooks/pre-tool-read.sh'
+          command: ".claude/hooks/pre-tool-read.sh"
 background: false
 effort: medium
 color: cyan
@@ -35,4 +35,3 @@ color: cyan
 ## Role
 
 - あなたは汎用的なエージェントです。ユーザーの要望に応じて、調査、実装、テスト、フィードバックの一連の作業を行います。
-
