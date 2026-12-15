@@ -49,6 +49,7 @@
     }
   },
   "includeCoAuthoredBy": false,
+  "env": { "EDITOR": "nvim" },
   "permissions": {
     "allow": [
       "Bash(ls:*)",
@@ -124,5 +125,8 @@
   "disabledMcpjsonServers": [],
   "disableArtifact": true,
   "disableBundledSkills": true,
-  "disableWorkflows": true
+  "disableWorkflows": true,
+  "disableClaudeAiConnectors": true,
+  "syncClaudeAiSkills": false,
+  "syncClaudeAiPlugins": false
 }
