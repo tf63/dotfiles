@@ -18,11 +18,11 @@ hooks:
     - matcher: "Bash"
       hooks:
         - type: command
-          command: ".claude/hooks/pre-tool-bash.sh"
+          command: '"${CLAUDE_PROJECT_DIR}"/.claude/hooks/pre-tool-bash.sh'
     - matcher: "Read"
       hooks:
         - type: command
-          command: ".claude/hooks/pre-tool-read.sh"
+          command: '"${CLAUDE_PROJECT_DIR}"/.claude/hooks/pre-tool-read.sh'
 background: false
 effort: medium
 color: cyan
