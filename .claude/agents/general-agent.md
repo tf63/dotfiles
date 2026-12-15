@@ -3,7 +3,6 @@ name: "general-agent"
 description: "汎用的なエージェントです"
 model: "sonnet"
 disallowedTools: [
-    Write
     LSP
     ScheduleWakeup
     CronCreate
@@ -12,7 +11,6 @@ disallowedTools: [
     EnterWorktree
     ExitWorktree
     TeamCreate
-    WebFetch
     WebSearch,
   ]
 hooks:

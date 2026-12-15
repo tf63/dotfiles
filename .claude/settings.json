@@ -1,12 +1,15 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "companyAnnouncements": ["これは dotfiles のリポジトリです"],
   "includeCoAuthoredBy": false,
   "permissions": {
     "allow": [
       "Bash(ls:*)",
       "Bash(tree:*)",
       "Bash(grep:*)",
+      "Bash(rg:*)",
       "Bash(xargs grep:*)",
+      "Bash(xargs rg:*)",
       "Bash(touch:*)",
       "Bash(cp -n:*)",
       "Bash(mv:*)",
@@ -17,6 +20,11 @@
       "Bash(pwd:*)",
       "Bash(wc -l:*)",
       "Bash(trash:*)",
+      "Bash(sort:*)",
+      "Bash(true:*)",
+      "Bash(false:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
       "Bash(git status:*)",
       "Bash(git diff:*)",
       "Bash(git show:*)",
@@ -24,13 +32,18 @@
       "Bash(git branch -a)",
       "Bash(gh pr view:*)",
       "Bash(gh pr diff:*)",
-      "Bash(gh pr list:*)"
+      "Bash(gh pr list:*)",
+      "WebFetch(domain:zenn.dev)",
+      "WebFetch(domain:qiita.com)",
+      "WebFetch(domain:stackoverflow.com)"
     ],
     "ask": [
+      "Bash(git push:*)",
       "Bash(gh pr create:*)",
       "Bash(gh pr review:*)",
       "Bash(gh pr comment:*)",
-      "Bash(gh pr edit:*)"
+      "Bash(gh pr edit:*)",
+      "Bash(gh api:*)"
     ],
     "deny": [
       "Read(.env)",
@@ -43,13 +56,15 @@
       "Agent(general-purpose)"
     ]
   },
+  "statusLine": {
+    "type": "command",
+    "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/statusline.sh"
+  },
+  "plansDirectory": ".claude/plans",
+  "autoMemoryDirectory": ".claude/memories",
   "enabledMcpjsonServers": [],
   "disabledMcpjsonServers": [],
   "disableArtifact": true,
-  "companyAnnouncements": ["これは dotfiles のリポジトリです"],
-  "skillOverrides": {
-    "artifact-design": "off"
-  },
-  "plansDirectory": ".claude/plans",
-  "autoMemoryDirectory": ".claude/memories"
+  "disableBundledSkills": true,
+  "disableWorkflows": true
 }
