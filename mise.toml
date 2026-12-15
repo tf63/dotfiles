@@ -3,6 +3,6 @@
 go = "1.27.4"
 
 [tasks]
-claude-general = 'claude --agent general-agent --permission-mode default'
+claude-general = 'claude --agent general-agent --permission-mode auto'
 
 [env]
