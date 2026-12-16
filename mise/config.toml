@@ -34,6 +34,8 @@ portless = "0.17.0"
 "github:cli/cli" = "v2.103.3"
 "npm:@mermaid-js/mermaid-cli" = "11.15.0"
 
+"go:github.com/tf63/napy" = "v0.1.0"
+
 [tasks]
 show-config = { run = "bat ~/.config/mise/config.toml" }
 show-local-config = { run = "bat ~/.config/mise/config.local.toml" }
