@@ -3,7 +3,6 @@
 "npm:oxfmt" = "0.68.0"
 
 [tasks]
-claude-general = 'claude --agent general-agent --permission-mode auto'
 format = 'oxfmt .'
 format-check = 'oxfmt --check .'
 
