@@ -41,7 +41,7 @@ backend = "go:github.com/tf63/vetol/cmd/vetol"
 specifiers = ["v0.1.0"]
 
 [[tools."npm:oxfmt"]]
-version = "0.68.0"
-aube = { path = ".mise/locks/npm-oxfmt/0.68.0", digest = "sha256:77b5f0babfeae0bf16bc5f66996d6554cbb5ab2b6c30ae27db057f3b5f111355" }
+version = "0.83.0"
+aube = { path = ".mise/locks/npm-oxfmt/0.83.0", digest = "sha256:1bc46e1d5ff8038ba265c18c8160d12397168d4f7ea6411f0ee5db32b7c1d3b9" }
 backend = "npm:oxfmt"
-specifiers = ["0.68.0"]
+specifiers = ["0.83.0"]

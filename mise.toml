@@ -1,6 +1,6 @@
 [tools]
 "go:github.com/tf63/vetol/cmd/vetol" = "v0.1.0"
-"npm:oxfmt" = "0.68.0"
+"npm:oxfmt" = "0.83.0"
 
 [tasks]
 format = 'oxfmt .'
