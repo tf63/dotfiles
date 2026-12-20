@@ -2,6 +2,6 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
-    "portless": "0.17.0"
+    "oxfmt": "0.83.0"
   }
 }
