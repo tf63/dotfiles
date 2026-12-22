@@ -157,3 +157,5 @@ end
 for _, lhs in ipairs({ "<C-S-]>", "<C-}>" }) do
   vim.keymap.set("n", lhs, move_skip_explorer("l"), { desc = "Right window (skip explorer)" })
 end
+
+vim.keymap.set({ "n", "i", "v" }, "<C-q>", "<cmd>qa<cr>", { desc = "Quit all" })

@@ -22,6 +22,10 @@ return {
     "folke/snacks.nvim",
     opts = {
       picker = {
+        win = {
+          input = { keys = { ["<c-q>"] = false } },
+          list = { keys = { ["<c-q>"] = false } },
+        },
         layout = {
           layout = {
             width = 25,
