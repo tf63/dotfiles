@@ -34,6 +34,7 @@ portless = "0.17.0"
 "github:cli/cli" = "v2.103.3"
 "npm:@mermaid-js/mermaid-cli" = "11.15.0"
 
+"go:github.com/tf63/vetol/cmd/vetol" = "v0.1.0"
 "go:github.com/tf63/napy" = "v0.1.0"
 
 [tasks]
@@ -44,5 +45,6 @@ hunk-diff = { dir = "{{cwd}}", run = "hunk diff --mode split --transparent-bg --
 hunk-diff-staged = { dir = "{{cwd}}", run = "hunk diff --staged --mode split --transparent-bg --theme midnight-ink" }
 hunk-show = { dir = "{{cwd}}", run = "hunk show --mode split --transparent-bg --theme midnight-ink" }
 
-claude-general = { run = 'claude --agent general-agent --permission-mode auto', dir = "{{cwd}}" }
+claude-general = { run = 'claude --agent general-agent --permission-mode auto --settings "{\"sandbox\":{\"filesystem\":{\"allowRead\":[\"$PWD\"]}}}"', dir = "{{cwd}}" }
+claude-writing = { run = 'claude --agent writing-agent --permission-mode auto --settings "{\"sandbox\":{\"filesystem\":{\"allowRead\":[\"$PWD\"]}}}"', dir = "{{cwd}}" }
 

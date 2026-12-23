@@ -1,6 +1,8 @@
 {
   "mode": "allowlist",
   "rules": [
+    { "command": "cat" },
+    { "command": "echo" },
     { "command": "ls" },
     { "command": "tree" },
     { "command": "grep" },
@@ -8,10 +10,10 @@
     { "command": "xargs rg" },
     { "command": "xargs grep" },
     { "command": "touch" },
+    { "command": "mv", "include": ["-n"], "exclude": ["-f"] },
     { "command": "cp", "include": ["-n"] },
     { "command": "echo" },
     { "command": "sed", "include": ["-n"] },
-    { "command": "mv" },
     { "command": "mkdir" },
     { "command": "find", "exclude": ["-exec"] },
     { "command": "head" },
@@ -20,6 +22,9 @@
     { "command": "wc", "include": ["-l"] },
     { "command": "trash" },
     { "command": "sort" },
+    { "command": "date" },
+    { "command": "cut" },
+    { "command": "jq" },
     { "command": "true" },
     { "command": "false" },
     { "command": "git add" },
@@ -35,6 +40,7 @@
     { "command": "gh pr list" },
     { "command": "gh pr create" },
     { "command": "gh pr review" },
-    { "command": "gh api" }
+    { "command": "gh pr comment" },
+    { "command": "gh pr edit" }
   ]
 }
