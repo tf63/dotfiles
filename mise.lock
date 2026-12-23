@@ -36,9 +36,9 @@ checksum = "sha256:d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1
 url = "https://dl.google.com/go/go1.27.5.windows-amd64.zip"
 
 [[tools."go:github.com/tf63/vetol/cmd/vetol"]]
-version = "0.1.0"
+version = "0.2.0"
 backend = "go:github.com/tf63/vetol/cmd/vetol"
-specifiers = ["v0.1.0"]
+specifiers = ["v0.2.0"]
 
 [[tools."npm:oxfmt"]]
 version = "0.68.0"

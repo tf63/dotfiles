@@ -1,5 +1,5 @@
 [tools]
-"go:github.com/tf63/vetol/cmd/vetol" = "v0.1.0"
+"go:github.com/tf63/vetol/cmd/vetol" = "v0.2.0"
 "npm:oxfmt" = "0.68.0"
 
 [tasks]
