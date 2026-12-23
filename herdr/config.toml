@@ -3,12 +3,21 @@ onboarding = false
 [terminal]
 default_shell = "fish"
 
+[ui]
+show_agent_labels_on_pane_borders = true
+
+[ui.sound]
+enabled = false
+
+[theme]
+name = "tokyo-night"
+auto_switch = false
+
 [keys]
 prefix = "ctrl+f"
 
 goto = "prefix+m"
 detach = "prefix+q"
-copy_mode = "prefix+c"
 
 new_tab = "prefix+enter"
 rename_tab = "prefix+r"
@@ -38,6 +47,22 @@ key = "prefix+g"
 type = "popup"
 command = "lazygit"
 description = "run lazygit"
+width = "95%"
+height = "95%"
+
+[[keys.command]]
+key = "prefix+v"
+type = "popup"
+command = "nvim"
+description = "run nvim"
+width = "95%"
+height = "95%"
+
+[[keys.command]]
+key = "prefix+c"
+type = "popup"
+command = "mise claude-general"
+description = "run claude code"
 width = "95%"
 height = "95%"
 
@@ -73,12 +98,3 @@ description = "run hunk"
 width = "95%"
 height = "95%"
 
-[ui]
-show_agent_labels_on_pane_borders = true
-
-[ui.sound]
-enabled = false
-
-[theme]
-name = "tokyo-night"
-auto_switch = false
