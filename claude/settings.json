@@ -1,21 +1,14 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "model": "sonnet",
-  "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "*",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash '/Users/tf63/.claude/hooks/herdr-agent-state.sh' session",
-            "timeout": 10
-          }
-        ]
-      }
-    ]
-  },
   "theme": "dark-daltonized",
+  "includeCoAuthoredBy": false,
+  "disableArtifact": true,
+  "disableBundledSkills": true,
+  "disableWorkflows": true,
+  "disableClaudeAiConnectors": true,
+  "syncClaudeAiSkills": false,
+  "syncClaudeAiPlugins": false,
+  "model": "sonnet",
   "modelSettings": {
     "claude-sonnet-5-5": {
       "autoCompactWindow": 1000000
@@ -48,8 +41,11 @@
       "autoCompactWindow": 1000000
     }
   },
-  "includeCoAuthoredBy": false,
-  "env": { "EDITOR": "nvim" },
+  "env": {
+    "EDITOR": "nvim",
+    "BASH_MAX_OUTPUT_LENGTH": "5000",
+    "CLAUDE_CODE_FILE_READ_MAX_OUTPUT_TOKENS": "5000"
+  },
   "permissions": {
     "allow": [
       "Bash(cat:*)",
@@ -213,17 +209,21 @@
       "gh pr edit"
     ],
     "filesystem": {
-      "denyWrite": ["~/"],
-      "denyRead": ["~/"],
-      "allowRead": ["~/.claude/projects"]
+      "denyWrite": ["~/"]
     }
   },
-  "enabledMcpjsonServers": [],
-  "disabledMcpjsonServers": [],
-  "disableArtifact": true,
-  "disableBundledSkills": true,
-  "disableWorkflows": true,
-  "disableClaudeAiConnectors": true,
-  "syncClaudeAiSkills": false,
-  "syncClaudeAiPlugins": false
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash '/Users/tf63/.claude/hooks/herdr-agent-state.sh' session",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
 }
