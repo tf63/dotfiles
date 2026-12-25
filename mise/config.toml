@@ -1,8 +1,8 @@
 [settings]
 lockfile = true
+experimental = true
 minimum_release_age = "3d"
 idiomatic_version_file_enable_tools = []
-experimental = true
 
 [tools]
 go = "1.27.4"
@@ -34,7 +34,7 @@ portless = "0.17.0"
 "github:cli/cli" = "v2.103.3"
 "npm:@mermaid-js/mermaid-cli" = "11.15.0"
 
-"go:github.com/tf63/vetol/cmd/vetol" = "v0.1.0"
+"go:github.com/tf63/vetol/cmd/vetol" = "v0.2.0"
 "go:github.com/tf63/napy" = "v0.1.0"
 
 [tasks]
@@ -47,4 +47,13 @@ hunk-show = { dir = "{{cwd}}", run = "hunk show --mode split --transparent-bg --
 
 claude-general = { run = 'claude --agent general-agent --permission-mode auto --settings "{\"sandbox\":{\"filesystem\":{\"allowRead\":[\"$PWD\"]}}}"', dir = "{{cwd}}" }
 claude-writing = { run = 'claude --agent writing-agent --permission-mode auto --settings "{\"sandbox\":{\"filesystem\":{\"allowRead\":[\"$PWD\"]}}}"', dir = "{{cwd}}" }
+
+claude-install-marketplace = { run = "claude plugin marketplace add tf63/claude-marketplace", dir = "{{cwd}}" }
+claude-install-plugin = { run = [
+  'claude plugin install base-plugin@tf63',
+  'claude plugin install hook-read-plugin@tf63',
+  'claude plugin install hook-vetol-plugin@tf63',
+  'claude plugin install hook-bash-plugin@tf63',
+  "claude plugin install rule-base-plugin@tf63",
+], dir = "{{cwd}}" }
 

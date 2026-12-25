@@ -277,6 +277,11 @@ version = "0.1.0"
 backend = "go:github.com/tf63/napy"
 specifiers = ["v0.1.0"]
 
+[[tools."go:github.com/tf63/vetol/cmd/vetol"]]
+version = "0.2.0"
+backend = "go:github.com/tf63/vetol/cmd/vetol"
+specifiers = ["latest"]
+
 [[tools.herdr]]
 version = "v0.9.5"
 backend = "aqua:herdrdev/herdr"
@@ -552,13 +557,13 @@ url = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip"
 
 [[tools."npm:@mermaid-js/mermaid-cli"]]
 version = "11.15.0"
-aube = { path = "locks/npm-mermaid-js-mermaid-cli/11.15.0", digest = "sha256:69fb8e669b5e38a6c89738a95fb687e139185fae839729eef6c69986f7b4da93" }
+aube = { path = ".mise/locks/npm-mermaid-js-mermaid-cli/11.15.0", digest = "sha256:69fb8e669b5e38a6c89738a95fb687e139185fae839729eef6c69986f7b4da93" }
 backend = "npm:@mermaid-js/mermaid-cli"
 specifiers = ["11.15.0"]
 
 [[tools.portless]]
 version = "0.17.0"
-aube = { path = "locks/portless/0.17.0", digest = "sha256:056fce5ac2c1e80331deabb71cfba3df5a02ba2e6ee0be2537e7f7a8a86837a2" }
+aube = { path = ".mise/locks/portless/0.17.0", digest = "sha256:056fce5ac2c1e80331deabb71cfba3df5a02ba2e6ee0be2537e7f7a8a86837a2" }
 backend = "npm:portless"
 specifiers = ["0.17.0"]
 
