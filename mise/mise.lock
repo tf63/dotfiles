@@ -280,7 +280,7 @@ specifiers = ["v0.1.0"]
 [[tools."go:github.com/tf63/vetol/cmd/vetol"]]
 version = "0.2.0"
 backend = "go:github.com/tf63/vetol/cmd/vetol"
-specifiers = ["latest"]
+specifiers = ["v0.2.0"]
 
 [[tools.herdr]]
 version = "v0.9.5"
