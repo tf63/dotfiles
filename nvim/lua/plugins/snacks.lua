@@ -1,20 +1,44 @@
 local excludes = {
   -- common
-  ".git", ".DS_Store", "*.log", "tmp", ".cache", "coverage",
-  "*.min.js", "*.map",
+  ".git",
+  ".DS_Store",
+  "*.log",
+  "tmp",
+  ".cache",
+  "coverage",
+  "*.min.js",
+  "*.map",
   -- mise
   ".mise",
+  "mise.lock",
   -- python
-  "venv", ".venv", "__pycache__", "*.pyc", ".pytest_cache",
-  ".mypy_cache", ".ruff_cache", ".tox", "*.egg-info", ".ipynb_checkpoints",
+  "venv",
+  ".venv",
+  "__pycache__",
+  "*.pyc",
+  ".pytest_cache",
+  ".mypy_cache",
+  ".ruff_cache",
+  ".tox",
+  "*.egg-info",
+  ".ipynb_checkpoints",
   -- ruby
-  ".bundle", "vendor/bundle",
+  ".bundle",
+  "vendor/bundle",
   -- go
-  "vendor", "bin",
+  "vendor",
+  "bin",
   -- ts/js
-  "node_modules", "dist", "build", ".next", ".nuxt", ".turbo",
+  "node_modules",
+  "dist",
+  "build",
+  ".next",
+  ".nuxt",
+  ".turbo",
   "*.tsbuildinfo",
-  "package-lock.json", "yarn.lock", "pnpm-lock.yaml",
+  "package-lock.json",
+  "yarn.lock",
+  "pnpm-lock.yaml",
 }
 
 return {
@@ -36,7 +60,7 @@ return {
             hidden = true,
             ignored = true,
             follow_file = true,
-            exclude = { ".git", ".mise", ".DS_Store" },
+            exclude = { ".git", ".mise", ".DS_Store", ".cc-writes" },
           },
           grep = {
             hidden = true,
