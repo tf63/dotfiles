@@ -3,3 +3,4 @@ backup
 karabiner/automatic_backups/
 local.fish
 home/.gitconfig-signing
+fish_variables
