@@ -1,6 +1,6 @@
 # dotfiles
 
-![](imgs/terminal.png)
+![](img/terminal.png)
 
 ## Commands
 
