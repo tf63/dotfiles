@@ -39,62 +39,60 @@ key = "prefix+t"
 type = "popup"
 command = "fish"
 description = "open scratch terminal"
-width = "95%"
-height = "95%"
+width = "98%"
+height = "98%"
 
 [[keys.command]]
 key = "prefix+g"
 type = "popup"
 command = "lazygit"
 description = "run lazygit"
-width = "95%"
-height = "95%"
+width = "98%"
+height = "98%"
 
 [[keys.command]]
 key = "prefix+v"
 type = "popup"
 command = "nvim"
 description = "run nvim"
-width = "95%"
-height = "95%"
+width = "98%"
+height = "98%"
 
 [[keys.command]]
 key = "prefix+c"
-type = "popup"
-command = "mise claude-general"
-description = "run claude code"
-width = "95%"
-height = "95%"
+type = "shell"
+command = 'id=$("$HERDR_BIN_PATH" pane split "$HERDR_ACTIVE_PANE_ID" --direction right --cwd "$HERDR_ACTIVE_PANE_CWD" --focus | jq -r .result.pane.pane_id) && "$HERDR_BIN_PATH" pane run "$id" "mise claude-general; exit"'
+description = "run claude code (right pane)"
 
 [[keys.command]]
 key = "prefix+d"
 type = "popup"
 command = "lazydocker"
 description = "run lazydocker"
-width = "95%"
-height = "95%"
+width = "98%"
+height = "98%"
 
 [[keys.command]]
 key = "prefix+s"
 type = "popup"
 command = "spf"
 description = "run superfile"
-width = "95%"
-height = "95%"
+width = "98%"
+height = "98%"
 
 [[keys.command]]
 key = "prefix+e"
 type = "popup"
 command = "fish -c 'yazi'"
 description = "run yazi"
-width = "95%"
-height = "95%"
+width = "98%"
+height = "98%"
 
 [[keys.command]]
 key = "prefix+o"
 type = "popup"
 command = "mise hunk-diff"
 description = "run hunk"
-width = "95%"
-height = "95%"
+width = "98%"
+height = "98%"
 
