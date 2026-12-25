@@ -29,5 +29,5 @@
 [ ! -e ~/.claude/agents ] && ln -sn ~/projects/dotfiles/claude/agents ~/.claude/agents
 [ ! -e ~/.claude/scripts ] && ln -sn ~/projects/dotfiles/claude/scripts ~/.claude/scripts
 [ ! -e ~/.claude/skills ] && ln -sn ~/projects/dotfiles/claude/skills ~/.claude/skills
-[ ! -e ~/.claude/hooks/pre-tool-bash.sh ] && ln -sn ~/projects/dotfiles/claude/hooks/pre-tool-bash.sh ~/.claude/hooks/pre-tool-bash.sh
-[ ! -e ~/.claude/hooks/pre-tool-read.sh ] && ln -sn ~/projects/dotfiles/claude/hooks/pre-tool-read.sh ~/.claude/hooks/pre-tool-read.sh
+[ ! -e ~/.claude/hooks/pre-tool-bash-vetol.py ] && ln -sn ~/projects/dotfiles/claude/hooks/pre-tool-bash-vetol.py ~/.claude/hooks/pre-tool-bash-vetol.py
+[ ! -e ~/.claude/hooks/pre-tool-read.py ] && ln -sn ~/projects/dotfiles/claude/hooks/pre-tool-read.py ~/.claude/hooks/pre-tool-read.py
