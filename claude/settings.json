@@ -165,7 +165,8 @@
     "hook-read-plugin@tf63": false,
     "hook-vetol-plugin@tf63": false,
     "hook-bash-plugin@tf63": false,
-    "rule-base-plugin@tf63": false
+    "rule-base-plugin@tf63": false,
+    "rule-go-plugin@tf63": false
   },
   "extraKnownMarketplaces": {
     "tf63": {
@@ -180,8 +181,8 @@
     "autoAllowBashIfSandboxed": true,
     "allowUnsandboxedCommands": false,
     "network": {
-      "strictAllowlist": true,
-      "allowedDomains": []
+      "allowedDomains": [],
+      "strictAllowlist": true
     },
     "filesystem": {
       "denyWrite": ["~/"]

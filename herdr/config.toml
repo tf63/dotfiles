@@ -96,3 +96,9 @@ description = "run hunk"
 width = "98%"
 height = "98%"
 
+[[keys.command]]
+key = "prefix+b"
+type = "plugin_action"
+command = "tf63.fzf-files.open"
+description = "Open a recent path in $EDITOR"
+
