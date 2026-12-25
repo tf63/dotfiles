@@ -25,6 +25,7 @@
 
 [ ! -e ~/.claude/settings.json ] && ln -sn ~/projects/dotfiles/claude/settings.json ~/.claude/settings.json
 [ ! -e ~/.claude/vetol.json ] && ln -sn ~/projects/dotfiles/claude/vetol.json ~/.claude/vetol.json
+[ ! -e ~/.claude/.ripgreprc ] && ln -sn ~/projects/dotfiles/claude/.ripgreprc ~/.claude/.ripgreprc
 [ ! -e ~/.claude/agents ] && ln -sn ~/projects/dotfiles/claude/agents ~/.claude/agents
 [ ! -e ~/.claude/scripts ] && ln -sn ~/projects/dotfiles/claude/scripts ~/.claude/scripts
 [ ! -e ~/.claude/skills ] && ln -sn ~/projects/dotfiles/claude/skills ~/.claude/skills
