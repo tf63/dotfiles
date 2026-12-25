@@ -1,19 +1,18 @@
 ---
 name: "general-agent"
-description: "汎用的なエージェントです"
+description: "汎用的なエージェント"
 model: "sonnet"
-disallowedTools:
-  [LSP, ScheduleWakeup, CronCreate, CronDelete, CronList, EnterWorktree, ExitWorktree, TeamCreate]
+disallowedTools: []
 hooks:
   PreToolUse:
     - matcher: "Bash"
       hooks:
         - type: command
-          command: '"$HOME"/.claude/hooks/pre-tool-bash.sh'
+          command: 'python3 "$HOME"/.claude/hooks/pre-tool-bash-vetol.py'
     - matcher: "Read"
       hooks:
         - type: command
-          command: '"$HOME"/.claude/hooks/pre-tool-read.sh'
+          command: 'python3 "$HOME"/.claude/hooks/pre-tool-read.py'
 background: true
 effort: medium
 color: purple

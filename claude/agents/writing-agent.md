@@ -1,30 +1,18 @@
 ---
 name: "writing-agent"
-description: "ドキュメントの執筆を担当します"
+description: "ドキュメントを執筆するエージェント"
 model: "sonnet"
-disallowedTools:
-  [
-    Agent,
-    LSP,
-    ScheduleWakeup,
-    CronCreate,
-    CronDelete,
-    CronList,
-    EnterWorktree,
-    ExitWorktree,
-    TeamCreate,
-    WebSearch,
-  ]
+disallowedTools: [Agent]
 hooks:
   PreToolUse:
     - matcher: "Bash"
       hooks:
         - type: command
-          command: '"$HOME"/.claude/hooks/pre-tool-bash.sh'
+          command: 'python3 "$HOME"/.claude/hooks/pre-tool-bash-vetol.py'
     - matcher: "Read"
       hooks:
         - type: command
-          command: '"$HOME"/.claude/hooks/pre-tool-read.sh'
+          command: 'python3 "$HOME"/.claude/hooks/pre-tool-read.py'
 background: true
 effort: medium
 color: yellow
