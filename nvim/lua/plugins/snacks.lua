@@ -61,6 +61,7 @@ return {
             ignored = true,
             follow_file = true,
             exclude = { ".git", ".mise", ".DS_Store", ".cc-writes" },
+            win = { list = { keys = { ["<c-g>"] = false } } },
           },
           grep = {
             hidden = true,

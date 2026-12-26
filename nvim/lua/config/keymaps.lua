@@ -140,6 +140,19 @@ vim.keymap.set("n", "<C-b>", function()
   Snacks.explorer()
 end, { desc = "Focus Explorer" })
 
+vim.keymap.set("n", "<C-g>", function()
+  local wins = vim.api.nvim_tabpage_list_wins(0)
+  table.insert(wins, 1, vim.fn.win_getid(vim.fn.winnr("#")))
+  for _, win in ipairs(wins) do
+    if vim.api.nvim_win_is_valid(win) and vim.api.nvim_win_get_config(win).relative == "" then
+      if vim.bo[vim.api.nvim_win_get_buf(win)].buftype == "" then
+        vim.api.nvim_set_current_win(win)
+        return
+      end
+    end
+  end
+end, { desc = "Focus Editor" })
+
 local function move_skip_explorer(dir)
   return function()
     local prev = vim.api.nvim_get_current_win()
